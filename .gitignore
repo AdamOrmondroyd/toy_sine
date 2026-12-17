@@ -2,7 +2,6 @@
 *chains/
 cache/
 run_pypolychord.py
-run.py
 toy_sine.sh
 *.npy
 *.pdf
@@ -14,4 +13,3 @@ submit*
 machine.file.*
 slurm-*
 env*/
-*plotting*
